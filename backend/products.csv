@@ -1,0 +1,101 @@
+id,name,category,price,available
+1,Apple iPhone 15 Pro,Electronics,999,true
+2,Apple MacBook Pro M3,Electronics,2499,true
+3,Apple Watch Series 9,Electronics,399,false
+4,Apricot Jam,Food,5.99,true
+5,Organic Apples,Food,3.49,true
+6,Samsung Galaxy S24,Electronics,899,true
+7,Sony WH-1000XM5 Headphones,Electronics,399,true
+8,Sony PlayStation 5,Electronics,499,false
+9,Sourdough Bread,Food,4.99,true
+10,Coffee Beans - Premium,Food,15.99,true
+11,Nike Air Max Shoes,Clothing,129,true
+12,Nike Dri-FIT Shirt,Clothing,35,true
+13,Adidas Ultraboost,Clothing,180,false
+14,Levi's Jeans,Clothing,79,true
+15,Leather Jacket,Clothing,299,true
+16,Dell XPS 15 Laptop,Electronics,1799,true
+17,HP Pavilion Desktop,Electronics,899,true
+18,LG 27-inch Monitor,Electronics,349,true
+19,Logitech MX Master Mouse,Electronics,99,true
+20,Mechanical Keyboard RGB,Electronics,149,true
+21,Whole Wheat Bread,Food,3.99,true
+22,Greek Yogurt,Food,4.49,true
+23,Almond Butter,Food,8.99,true
+24,Green Tea Bags,Food,6.99,true
+25,Dark Chocolate Bar,Food,3.49,true
+26,Cotton T-Shirt Pack,Clothing,25,true
+27,Running Shorts,Clothing,45,true
+28,Winter Coat,Clothing,199,false
+29,Sneakers White,Clothing,89,true
+30,Baseball Cap,Clothing,22,true
+31,Wireless Earbuds,Electronics,179,true
+32,Smart Watch Fitness,Electronics,249,true
+33,Tablet 10 inch,Electronics,399,true
+34,USB-C Cable 6ft,Electronics,12.99,true
+35,Phone Case Protective,Electronics,19.99,true
+36,Organic Honey,Food,11.99,true
+37,Pasta Whole Grain,Food,2.99,true
+38,Olive Oil Extra Virgin,Food,14.99,true
+39,Quinoa 2lb Bag,Food,9.99,true
+40,Protein Bars Box,Food,18.99,true
+41,Hoodie Premium Cotton,Clothing,65,true
+42,Dress Shirt Formal,Clothing,55,true
+43,Cargo Pants,Clothing,69,true
+44,Socks Pack of 6,Clothing,15,true
+45,Belt Leather Brown,Clothing,35,true
+46,Bluetooth Speaker,Electronics,79,true
+47,Power Bank 20000mAh,Electronics,45,true
+48,HDMI Cable 10ft,Electronics,16.99,true
+49,Webcam HD 1080p,Electronics,89,true
+50,Gaming Mouse Pad,Electronics,24.99,true
+51,Wireless Router AC1200,Electronics,69,true
+52,External SSD 1TB,Electronics,129,true
+53,Laptop Stand Aluminum,Electronics,45,true
+54,Blue Light Glasses,Electronics,29.99,true
+55,Surge Protector 8 Outlet,Electronics,22.99,true
+56,Peanut Butter Smooth,Food,5.99,true
+57,Coconut Milk Organic,Food,3.99,true
+58,Maple Syrup Pure,Food,12.99,true
+59,Rice Brown 5lb,Food,8.99,true
+60,Black Beans Canned,Food,1.99,true
+61,Workout Leggings,Clothing,48,true
+62,Compression Socks,Clothing,18,true
+63,Tank Top Athletic,Clothing,22,true
+64,Yoga Mat Premium,Clothing,39,true
+65,Gym Bag Duffel,Clothing,55,false
+66,4K Monitor 32 inch,Electronics,599,true
+67,Gaming Headset RGB,Electronics,89,true
+68,Desk Lamp LED,Electronics,35,true
+69,Portable Charger Mini,Electronics,19.99,true
+70,Screen Protector Glass,Electronics,9.99,true
+71,Granola Bars Variety,Food,7.99,true
+72,Trail Mix Premium,Food,9.99,true
+73,Energy Drinks 12 Pack,Food,15.99,true
+74,Sparkling Water Case,Food,6.99,true
+75,Kombucha Ginger,Food,4.49,true
+76,Sweatpants Fleece,Clothing,42,true
+77,Rain Jacket Waterproof,Clothing,78,true
+78,Thermal Underwear Set,Clothing,35,true
+79,Gloves Winter Warm,Clothing,24,true
+80,Scarf Cashmere Blend,Clothing,45,false
+81,Wireless Keyboard Mouse,Electronics,55,true
+82,Laptop Cooling Pad,Electronics,29.99,true
+83,Cable Management Box,Electronics,16.99,true
+84,Microphone USB Podcast,Electronics,79,true
+85,Ring Light 10 inch,Electronics,32.99,true
+86,Chia Seeds Organic,Food,8.99,true
+87,Flax Seeds Ground,Food,6.99,true
+88,Protein Powder Vanilla,Food,34.99,true
+89,Coconut Oil Unrefined,Food,11.99,true
+90,Apple Cider Vinegar,Food,5.99,true
+91,Polo Shirt Classic,Clothing,38,true
+92,Chino Pants Slim Fit,Clothing,58,true
+93,Blazer Business Casual,Clothing,129,true
+94,Loafers Leather,Clothing,89,true
+95,Watch Analog Classic,Clothing,65,true
+96,Portable SSD 500GB,Electronics,79,true
+97,Graphics Tablet Drawing,Electronics,149,true
+98,Printer Wireless,Electronics,199,false
+99,Paper Shredder,Electronics,69,true
+100,Desk Organizer Set,Electronics,24.99,true
